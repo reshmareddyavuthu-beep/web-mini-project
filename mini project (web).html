@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Healthy Life Care</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4fff4;
+}
+
+/* Navigation Bar */
+nav{
+    background:linear-gradient(90deg,#00c853,#00bcd4);
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+/* Page Sections */
+.page{
+    display:none;
+    min-height:90vh;
+    padding:50px;
+}
+
+.active{
+    display:block;
+}
+
+/* Home Page */
+#home{
+    background:linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url("https://images.unsplash.com/photo-1490645935967-10de6ba17061");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+}
+
+.hero{
+    margin-top:150px;
+}
+
+.hero h1{
+    font-size:60px;
+}
+
+.hero p{
+    font-size:24px;
+    margin-top:20px;
+}
+
+/* Cards */
+.title{
+    text-align:center;
+    color:white
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:black;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.15);
+}
+
+.card h3{
+    color:purple;
+    margin-bottom:15px;
+}
+
+.card ul li{
+    margin:10px 0;
+}
+
+.tip-card{
+    background:#8A2BE2;
+}
+
+.avoid-card{
+    background:#ff0000;
+}
+
+footer{
+    background:#00897b;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+/* HOME PAGE */
+#home{
+    background:linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1490645935967-10de6ba17061');
+    background-size:cover;
+    background-position:center;
+}
+
+/* MORNING FOODS PAGE */
+#morning{
+    background:linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1547592180-85f173990554');
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+/* HEALTH TIPS PAGE */
+#tips{
+    background:linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438');
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+/* FOODS TO AVOID PAGE */
+#avoid{
+    background:linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1513104890138-7c749659a591');
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">🌿 Healthy Life Care</div>
+
+<ul>
+<li><a href="#" onclick="showPage('home')">Home</a></li>
+<li><a href="#" onclick="showPage('morning')">Morning Foods</a></li>
+<li><a href="#" onclick="showPage('tips')">Healthy Tips</a></li>
+<li><a href="#" onclick="showPage('avoid')">Foods To Avoid</a></li>
+</ul>
+
+</nav>
+
+<!-- HOME PAGE -->
+
+<section id="home" class="page active">
+
+<div class="hero">
+
+<h1>Welcome To Healthy Life Care</h1>
+
+<p>Your Guide To Healthy Living</p>
+
+</div>
+
+</section>
+
+<!-- MORNING FOODS PAGE -->
+
+<section id="morning" class="page">
+
+<h1 class="title">🌅 Best Morning Foods</h1>
+
+<div class="cards">
+
+<div class="card">
+<h3>🍎 Fruits</h3>
+<ul>
+<li>Apple</li>
+<li>Banana</li>
+<li>Orange</li>
+<li>Papaya</li>
+<li>Watermelon</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🥛 Healthy Breakfast</h3>
+<ul>
+<li>Milk</li>
+<li>Oats</li>
+<li>Boiled Eggs</li>
+<li>Whole Grain Bread</li>
+<li>Yogurt</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🥜 Dry Fruits</h3>
+<ul>
+<li>Almonds</li>
+<li>Walnuts</li>
+<li>Dates</li>
+<li>Flax Seeds</li>
+<li>Cashews</li>
+</ul>
+</div>
+
+</div>
+
+</section>
+
+<!-- HEALTH TIPS PAGE -->
+
+<section id="tips" class="page">
+
+<h1 class="title">💪 Healthy Tips</h1>
+
+<div class="cards">
+
+<div class="card tip-card">
+<h3>💧 Drink Water</h3>
+<p>Drink 8-10 glasses of water daily.</p>
+</div>
+
+<div class="card tip-card">
+<h3>🏃 Exercise</h3>
+<p>Exercise at least 30 minutes every day.</p>
+</div>
+
+<div class="card tip-card">
+<h3>😴 Sleep Well</h3>
+<p>Sleep for 7-8 hours daily.</p>
+</div>
+
+<div class="card tip-card">
+<h3>🥗 Balanced Diet</h3>
+<p>Eat more fruits and vegetables.</p>
+</div>
+
+<div class="card tip-card">
+<h3>🧘 Stress Control</h3>
+<p>Practice meditation and yoga.</p>
+</div>
+
+<div class="card tip-card">
+<h3>🚶 Stay Active</h3>
+<p>Avoid sitting for long hours.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- FOODS TO AVOID PAGE -->
+
+<section id="avoid" class="page">
+
+<h1 class="title">🚫 Foods To Avoid</h1>
+
+<div class="cards">
+
+<div class="card avoid-card">
+<h3>🍔 Fast Foods</h3>
+<ul>
+<li>Burgers</li>
+<li>Pizza</li>
+<li>French Fries</li>
+<li>Fried Chicken</li>
+</ul>
+</div>
+
+<div class="card avoid-card">
+<h3>🥤 Sugary Drinks</h3>
+<ul>
+<li>Soft Drinks</li>
+<li>Energy Drinks</li>
+<li>Packed Juices</li>
+</ul>
+</div>
+
+<div class="card avoid-card">
+<h3>🍟 Processed Foods</h3>
+<ul>
+<li>Chips</li>
+<li>Packaged Snacks</li>
+<li>Processed Meat</li>
+</ul>
+</div>
+
+<div class="card avoid-card">
+<h3>🍰 Excess Sugar</h3>
+<ul>
+<li>Cakes</li>
+<li>Candies</li>
+<li>Too Many Sweets</li>
+</ul>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Healthy Life Care | Eat Healthy, Live Better
+</footer>
+
+<script>
+
+function showPage(pageId){
+
+let pages = document.querySelectorAll('.page');
+
+pages.forEach(page=>{
+page.classList.remove('active');
+});
+
+document.getElementById(pageId).classList.add('active');
+
+}
+
+</script>
+
+</body>
+</html>
